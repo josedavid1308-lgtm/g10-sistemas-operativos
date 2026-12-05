@@ -1,0 +1,66 @@
+---
+title: Sprint 1 - Montaje
+layout: default
+---
+
+# Sprint 1 · Montaje
+
+Video: [Ver video del Sprint 1 en YouTube](https://youtu.be/g6dm47vi-ek)
+
+## 1. VM gráfica (g10-grafica)
+
+Comandos: `date; hostnamectl | head -3; lsblk; df -h -x tmpfs`, `date; cat /etc/fstab`
+
+![lsblk gráfica](g1-lsblk.png)
+![df gráfica](g2-df.png)
+![fstab gráfica](g3-fstab.png)
+![navegadores y editores](g4-programas.png)
+
+| Partición | Tamaño |
+|---|---|
+| /boot/efi | 1 GB |
+| swap | 2 GB |
+| /home | 5 GB |
+| / | 16,9 GB |
+
+## 2. VM consola (g10-consola)
+
+Comandos: `date; hostnamectl | head -3; nproc; lsblk; df -h`, `date; cat /etc/fstab`, `sudo dnf install -y make rsync curl git wget`, `date; make --version | head -1; rsync --version | head -1; curl --version | head -1; git --version; wget --version | head -1`
+
+![lsblk consola](c1-lsblk.png)
+![fstab consola](c2-fstab.png)
+![herramientas](c3-herramientas.png)
+
+| Partición | Tamaño |
+|---|---|
+| /boot/efi | 600 MB |
+| /boot | 1 GB |
+| /var | 10 GB |
+| /home | 3 GB |
+| swap | 2 GB |
+| / | 8,6 GB |
+
+## 3. Red
+
+Comandos: `date; ip a`, `date; ping -c 3 192.168.56.2`, `date; ping -c 3 192.168.56.3`
+
+![ip a gráfica](g6-ipa.png)
+![ping gráfica](g7-ping.png)
+![ip a consola](c5-ipa.png)
+![ping consola](c6-ping.png)
+
+## 4. SSH
+
+Comando: `ssh jgonzalez@192.168.56.2`
+
+![ssh](ssh.png)
+
+## 5. Instantáneas
+
+![instantánea consola](snap-consola.png)
+![instantánea gráfica](snap-grafica.png)
+
+## Código del sprint
+
+![código gráfica](g5-codigo.png)
+![código consola](c4-codigo.png)
